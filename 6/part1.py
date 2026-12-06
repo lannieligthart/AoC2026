@@ -135,3 +135,4 @@ result = lights_map[(map.y_max/2, map.x_max/2)]
 map = aoc.Grid.from_dict(lights_map)
 
 aoc.check_result(infile, result, 6, 1582, s)
+
